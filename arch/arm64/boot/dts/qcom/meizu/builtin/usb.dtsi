@@ -47,5 +47,20 @@
 
 &qusb_phy1 {
 	status = "ok";
+	qcom,qusb-phy-reg-offset =
+		<0x240 /* QUSB2PHY_PORT_TUNE1 */
+		 0x1a0 /* QUSB2PHY_PLL_COMMON_STATUS_ONE */
+		 0x210 /* QUSB2PHY_PWR_CTRL1 */
+		 0x230 /* QUSB2PHY_INTR_CTRL */
+		 0x0a8 /* QUSB2PHY_PLL_CORE_INPUT_OVERRIDE */
+		 0x254 /* QUSB2PHY_TEST1 */
+		 0x198 /* PLL_BIAS_CONTROL_2 */
+		 0x228 /* QUSB2PHY_SQ_CTRL1 */
+		 0x22c /* QUSB2PHY_SQ_CTRL2 */
+		 0x27c /* QUSB2PHY_DEBUG_CTRL1 */
+		 0x280 /* QUSB2PHY_DEBUG_CTRL2 */
+		 0x284 /* QUSB2PHY_DEBUG_CTRL3 */
+		 0x288 /* QUSB2PHY_DEBUG_CTRL4 */
+		 0x2a0>; /* QUSB2PHY_STAT5 */
 	/delete-property/ qcom,override-bias-ctrl2;
 };
